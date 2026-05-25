@@ -1,0 +1,6 @@
+{
+  "name": "Spanish Pronunciation Trainer",
+  "description": "An interactive Spanish language trainer for Armenian speakers. Learn letters, practice speaking with voice recognition, train listening skills, and play word puzzles.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
